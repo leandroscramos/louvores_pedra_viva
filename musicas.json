@@ -347,6 +347,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -1967,8 +1968,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
-      "nova": "s",
       "extra": ""
     }
   },
@@ -2416,6 +2415,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -3971,6 +3971,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "cifra": "https://www.cifrashub.com.br/song/diante-do-trono/cancao-do-apocalipse",
       "extra": ""
     }
@@ -4992,6 +4993,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -6388,7 +6390,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -6648,27 +6649,27 @@
     "order": "",
     "arrangements": [],
     "lyrics": {
-      "full_text": "Minha fé não está firmada\nNas coisas que podes fazer\n\nEu aprendi\nA Te adorar pelo que és\n\nDEle vêm o sim e o amém\nSomente dEle e mais ninguém\n\nA Deus seja o louvor\n\nSe Deus fizer\nEle é Deus\n\nSe não fizer\nEle é Deus\n\nSe a porta abrir\nEle é Deus\n\nMas se fechar\nContinua sendo Deus\n\nSe a doença vier\nEle é Deus\n\nSe curado eu for\nEle é Deus\n\nSe tudo der certo\nEle é Deus\n\nMas se não der\nContinua sendo Deus\n\nNão o adoro pelo que Ele faz\nEu o adoro pelo que Ele é\n\nHaja o que houver\nSempre será Deus\n\nDeus é Deus\nDeus é Deus",
+      "full_text": "Minha fé não está firmada\nnas coisas que podes fazer\n\nEu aprendi\na Te adorar pelo que és\n\nDele vêm o sim e o amém\nSomente dEle e mais ninguém\n\nA Deus seja o louvor\n\nSe Deus fizer\nEle é Deus\n\nSe não fizer\nEle é Deus\n\nSe a porta abrir\nEle é Deus\n\nMas se fechar\ncontinua sendo Deus\n\nSe a doença vier\nEle é Deus\n\nSe curado eu for\nEle é Deus\n\nSe tudo der certo\nEle é Deus\n\nMas se não der\ncontinua sendo Deus\n\nNão o adoro pelo que Ele faz\nEu o adoro pelo que Ele é\n\nHaja o que houver\nsempre será Deus\n ",
       "full_text_with_comment": null,
       "paragraphs": [
         {
           "number": 1,
           "description": "",
-          "text": "Minha fé não está firmada\nNas coisas que podes fazer",
+          "text": "Minha fé não está firmada\nnas coisas que podes fazer",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 2,
           "description": "",
-          "text": "Eu aprendi\nA Te adorar pelo que és",
+          "text": "Eu aprendi\na Te adorar pelo que és",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 3,
           "description": "",
-          "text": "DEle vêm o sim e o amém\nSomente dEle e mais ninguém",
+          "text": "Dele vêm o sim e o amém\nSomente dEle e mais ninguém",
           "text_with_comment": null,
           "translations": null
         },
@@ -6703,7 +6704,7 @@
         {
           "number": 8,
           "description": "",
-          "text": "Mas se fechar\nContinua sendo Deus",
+          "text": "Mas se fechar\ncontinua sendo Deus",
           "text_with_comment": null,
           "translations": null
         },
@@ -6731,7 +6732,7 @@
         {
           "number": 12,
           "description": "",
-          "text": "Mas se não der\nContinua sendo Deus",
+          "text": "Mas se não der\ncontinua sendo Deus",
           "text_with_comment": null,
           "translations": null
         },
@@ -6745,14 +6746,7 @@
         {
           "number": 14,
           "description": "",
-          "text": "Haja o que houver\nSempre será Deus",
-          "text_with_comment": null,
-          "translations": null
-        },
-        {
-          "number": 15,
-          "description": "",
-          "text": "Deus é Deus\nDeus é Deus",
+          "text": "Haja o que houver\nsempre será Deus\n ",
           "text_with_comment": null,
           "translations": null
         }
@@ -6775,7 +6769,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -7460,6 +7453,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -9689,7 +9683,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -12357,6 +12350,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "cifra": "https://www.cifrashub.com.br/song/fernandinho/foi-na-cruz-nada-alem-do-sangue",
       "extra": ""
     }
@@ -18782,6 +18776,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -24928,7 +24923,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -27799,7 +27793,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -28934,7 +28927,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
@@ -30941,6 +30933,7 @@
       }
     },
     "extras": {
+      "playlist_semana": "s",
       "cifra": "https://www.cifrashub.com.br/song/gabriela-rocha/vida-aos-sepulcros-part-elevation-worship",
       "extra": ""
     }
@@ -31077,7 +31070,7 @@
     "order": "",
     "arrangements": [],
     "lyrics": {
-      "full_text": "Quando a noite fria\ncair sobre mim\n\nE num deserto\neu me encontrar\n\nMe vi cercado\npor egípcios e por faraó\n\nSendo impedido\nde prosseguir\n\nSei que o Teu fogo\ncairá sobre mim\n\nSei que o Teu fogo\ncairá sobre mim\n\nE me levará em\nTi confiar\n\nE me levará em\nTi confiar\n\nEntão eu direi\nôô, abra-se o mar\n\nE eu passarei\npulando e dançando\nem Sua presença\n\nEntão eu direi\nôô, abra-se o mar\n\nE eu passarei\npulando e dançando\nem Sua presença\n\nPor isso eu pulo\npulo, pulo, pulo, pulo\nna presença do Rei\n\nPor isso eu danço\ndanço, danço, danço, danço\nna presença do Rei\n\nPor isso eu grito\ngrito, grito, grito, grito\nna presença do Rei\n\nPor isso eu corro\ncorro, corro, corro, corro\nna presença do Rei",
+      "full_text": "Quando a noite fria\ncair sobre mim\n\nE num deserto\neu me encontrar\n\nMe vi cercado\npor egípcios e por faraó\n\nSendo impedido\nde prosseguir\n\nSei que o Teu fogo\ncairá sobre mim\n\nSei que o Teu fogo\ncairá sobre mim\n\nE me levará em\nTi confiar\n\nE me levará em\nTi confiar\n\nEntão eu direi\nôô, abra-se o mar\n\nE eu passarei pulando\ne dançando em Sua presença\n\nEntão eu direi\nôô, abra-se o mar\n\nE eu passarei pulando\ne dançando em Sua presença\n\nPor isso eu pulo,\npulo, pulo, pulo, pulo\nna presença do Rei\n\nPor isso eu danço,\ndanço, danço, danço, danço\nna presença do Rei\n\nPor isso eu grito,\ngrito, grito, grito, grito\nna presença do Rei\n\nPor isso eu corro,\ncorro, corro, corro, corro\nna presença do Rei",
       "full_text_with_comment": null,
       "paragraphs": [
         {
@@ -31146,7 +31139,7 @@
         {
           "number": 10,
           "description": "",
-          "text": "E eu passarei\npulando e dançando\nem Sua presença",
+          "text": "E eu passarei pulando\ne dançando em Sua presença",
           "text_with_comment": null,
           "translations": null
         },
@@ -31160,35 +31153,35 @@
         {
           "number": 12,
           "description": "",
-          "text": "E eu passarei\npulando e dançando\nem Sua presença",
+          "text": "E eu passarei pulando\ne dançando em Sua presença",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 13,
           "description": "",
-          "text": "Por isso eu pulo\npulo, pulo, pulo, pulo\nna presença do Rei",
+          "text": "Por isso eu pulo,\npulo, pulo, pulo, pulo\nna presença do Rei",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 14,
           "description": "",
-          "text": "Por isso eu danço\ndanço, danço, danço, danço\nna presença do Rei",
+          "text": "Por isso eu danço,\ndanço, danço, danço, danço\nna presença do Rei",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 15,
           "description": "",
-          "text": "Por isso eu grito\ngrito, grito, grito, grito\nna presença do Rei",
+          "text": "Por isso eu grito,\ngrito, grito, grito, grito\nna presença do Rei",
           "text_with_comment": null,
           "translations": null
         },
         {
           "number": 16,
           "description": "",
-          "text": "Por isso eu corro\ncorro, corro, corro, corro\nna presença do Rei",
+          "text": "Por isso eu corro,\ncorro, corro, corro, corro\nna presença do Rei",
           "text_with_comment": null,
           "translations": null
         }
@@ -31211,7 +31204,6 @@
       }
     },
     "extras": {
-      "playlist_semana": "s",
       "extra": ""
     }
   },
