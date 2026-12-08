@@ -1,6 +1,6 @@
 {
   "start": "2026-01-01",
-  "end": "2026-12-03",
+  "end": "2026-12-31",
   "songs": [
     {
       "song": {
@@ -175,10 +175,28 @@
     },
     {
       "song": {
+        "id": "1761670629356",
+        "title": "Bondade de Deus",
+        "artist": "Isaias Saad",
+        "author": "Jason Ingram, Jenn Johnson, Ben Fielding, Ed Cash, Brian Johnson"
+      },
+      "occurrences": "4"
+    },
+    {
+      "song": {
         "id": "1782155778748",
         "title": "Chuva de Poder",
         "artist": "Eyshila",
         "author": "Eyshila"
+      },
+      "occurrences": "4"
+    },
+    {
+      "song": {
+        "id": "1761051397113",
+        "title": "Consagração",
+        "artist": "Aline Barros",
+        "author": "Anderson Mattos, Marcelo de Mattos"
       },
       "occurrences": "4"
     },
@@ -346,19 +364,19 @@
     },
     {
       "song": {
-        "id": "1761670629356",
-        "title": "Bondade de Deus",
-        "artist": "Isaias Saad",
-        "author": "Jason Ingram, Jenn Johnson, Ben Fielding, Ed Cash, Brian Johnson"
+        "id": "1762266627995",
+        "title": "Alto Preço",
+        "artist": "Asaph Borba",
+        "author": "Asaph Borba, Jan Gottfridsson"
       },
       "occurrences": "3"
     },
     {
       "song": {
-        "id": "1761051397113",
-        "title": "Consagração",
-        "artist": "Aline Barros",
-        "author": "Anderson Mattos, Marcelo de Mattos"
+        "id": "1761654243271",
+        "title": "Canção do Apocalipse",
+        "artist": "Diante do Trono",
+        "author": "Ana Paula Valadão, Jennie Lee Riddle"
       },
       "occurrences": "3"
     },
@@ -368,6 +386,15 @@
         "title": "Deixa Queimar",
         "artist": "Alessandro Vilas Boas",
         "author": "Alessandro Vilas Boas"
+      },
+      "occurrences": "3"
+    },
+    {
+      "song": {
+        "id": "1762265590269",
+        "title": "Diante da Cruz",
+        "artist": "Aline Barros",
+        "author": "Darlene Zschech, Reuben Morgan"
       },
       "occurrences": "3"
     },
@@ -458,6 +485,15 @@
         "title": "Que Se Abram Os Céus",
         "artist": "Nívea Soares",
         "author": "Cody Carnes, Kari Jobe"
+      },
+      "occurrences": "3"
+    },
+    {
+      "song": {
+        "id": "1760470065486",
+        "title": "Renova-me",
+        "artist": "Aline Barros",
+        "author": "Marcos Witt"
       },
       "occurrences": "3"
     },
@@ -580,6 +616,15 @@
     },
     {
       "song": {
+        "id": "1760470049835",
+        "title": "Vitória No Deserto",
+        "artist": "Aline Barros",
+        "author": "Luciano Moreira"
+      },
+      "occurrences": "3"
+    },
+    {
+      "song": {
         "id": "1760984475830",
         "title": "Yahweh Se Manifestará",
         "artist": "Marcos Freire, Julliany Souza e Léo Brandão",
@@ -598,10 +643,10 @@
     },
     {
       "song": {
-        "id": "1762266627995",
-        "title": "Alto Preço",
-        "artist": "Asaph Borba",
-        "author": "Asaph Borba, Jan Gottfridsson"
+        "id": "1794942480691",
+        "title": "Alfa e Ômega",
+        "artist": "Aline Barros",
+        "author": ""
       },
       "occurrences": "2"
     },
@@ -629,15 +674,6 @@
         "title": "Bom Estarmos Aqui",
         "artist": "Renascer Praise",
         "author": "Silas Furtado"
-      },
-      "occurrences": "2"
-    },
-    {
-      "song": {
-        "id": "1761654243271",
-        "title": "Canção do Apocalipse",
-        "artist": "Diante do Trono",
-        "author": "Ana Paula Valadão, Jennie Lee Riddle"
       },
       "occurrences": "2"
     },
@@ -688,15 +724,6 @@
     },
     {
       "song": {
-        "id": "1762265590269",
-        "title": "Diante da Cruz",
-        "artist": "Aline Barros",
-        "author": "Darlene Zschech, Reuben Morgan"
-      },
-      "occurrences": "2"
-    },
-    {
-      "song": {
         "id": "1762265429345",
         "title": "Diante de Ti",
         "artist": "Quatro Por Um",
@@ -719,6 +746,15 @@
         "title": "Em Tua Presença",
         "artist": "Nívea Soares",
         "author": "Nívea Soares, Gustavo Soares"
+      },
+      "occurrences": "2"
+    },
+    {
+      "song": {
+        "id": "1789398602360",
+        "title": "Entrega",
+        "artist": "Vineyard",
+        "author": "Marc James"
       },
       "occurrences": "2"
     },
@@ -763,6 +799,15 @@
         "id": "1794339501643",
         "title": "Fogo Em Teus Olhos",
         "artist": "Carol Braga",
+        "author": ""
+      },
+      "occurrences": "2"
+    },
+    {
+      "song": {
+        "id": "1762287862268",
+        "title": "Foi na Cruz | Nada Além do Sangue | O Rei está voltando",
+        "artist": "Fernandinho e Gabriel Guedes",
         "author": ""
       },
       "occurrences": "2"
@@ -922,15 +967,6 @@
     },
     {
       "song": {
-        "id": "1760470065486",
-        "title": "Renova-me",
-        "artist": "Aline Barros",
-        "author": "Marcos Witt"
-      },
-      "occurrences": "2"
-    },
-    {
-      "song": {
         "id": "1762360494766",
         "title": "Restitui",
         "artist": "Toque no Altar",
@@ -967,15 +1003,6 @@
     },
     {
       "song": {
-        "id": "1760470049835",
-        "title": "Vitória No Deserto",
-        "artist": "Aline Barros",
-        "author": "Luciano Moreira"
-      },
-      "occurrences": "2"
-    },
-    {
-      "song": {
         "id": "1762360415903",
         "title": "A Bênção",
         "artist": "Gabriel Guedes e Nívea Soares",
@@ -989,15 +1016,6 @@
         "title": "Acende Outra Vez",
         "artist": "Jefferson \u0026 Suellen",
         "author": "Jeferson Rodrigo"
-      },
-      "occurrences": "1"
-    },
-    {
-      "song": {
-        "id": "1794942480691",
-        "title": "Alfa e Ômega",
-        "artist": "Aline Barros",
-        "author": ""
       },
       "occurrences": "1"
     },
@@ -1084,10 +1102,28 @@
     },
     {
       "song": {
+        "id": "1762265276884",
+        "title": "Deus Cuida de Mim",
+        "artist": "Kleber Lucas",
+        "author": "Kleber Lucas"
+      },
+      "occurrences": "1"
+    },
+    {
+      "song": {
         "id": "1762266099624",
         "title": "Deus De Promessas",
         "artist": "Toque no Altar",
         "author": "Davi Sacer, Ronald Fonseca, Verônica Sacer"
+      },
+      "occurrences": "1"
+    },
+    {
+      "song": {
+        "id": "1762265116379",
+        "title": "Deus é Deus",
+        "artist": "Delino Marçal",
+        "author": "Delino Marçal"
       },
       "occurrences": "1"
     },
@@ -1147,15 +1183,6 @@
     },
     {
       "song": {
-        "id": "1789398602360",
-        "title": "Entrega",
-        "artist": "Vineyard",
-        "author": "Marc James"
-      },
-      "occurrences": "1"
-    },
-    {
-      "song": {
         "id": "1762266748172",
         "title": "Espirito Enche a Minha Vida",
         "artist": "Min. Koinonya de Louvor",
@@ -1205,15 +1232,6 @@
         "title": "Faz Um Milagre Em Mim",
         "artist": "Regis Danese",
         "author": "Joselito, Kelly Danese"
-      },
-      "occurrences": "1"
-    },
-    {
-      "song": {
-        "id": "1762287862268",
-        "title": "Foi na Cruz | Nada Além do Sangue | O Rei está voltando",
-        "artist": "Fernandinho e Gabriel Guedes",
-        "author": ""
       },
       "occurrences": "1"
     },
@@ -1480,6 +1498,15 @@
     },
     {
       "song": {
+        "id": "1795623325684",
+        "title": "Tu Sondas",
+        "artist": "Ronaldo Bezerra",
+        "author": "Ronaldo Bezerra, Saúl Morales"
+      },
+      "occurrences": "1"
+    },
+    {
+      "song": {
         "id": "1780796153859",
         "title": "Tudo é Perda + Quem é Esse",
         "artist": "Felipe Carvalho",
@@ -1624,28 +1651,10 @@
     },
     {
       "song": {
-        "id": "1762265276884",
-        "title": "Deus Cuida de Mim",
-        "artist": "Kleber Lucas",
-        "author": "Kleber Lucas"
-      },
-      "occurrences": "0"
-    },
-    {
-      "song": {
         "id": "1762360754762",
         "title": "Deus do Impossível",
         "artist": "Toque no Altar",
         "author": "Rafael Bitencourt, Felipe Alves, Leandro Silva, Daniel Carvalho, Renato Barreto"
-      },
-      "occurrences": "0"
-    },
-    {
-      "song": {
-        "id": "1762265116379",
-        "title": "Deus é Deus",
-        "artist": "Delino Marçal",
-        "author": "Delino Marçal"
       },
       "occurrences": "0"
     },
@@ -1930,15 +1939,6 @@
     },
     {
       "song": {
-        "id": "1795623325684",
-        "title": "Tu Sondas",
-        "artist": "Ronaldo Bezerra",
-        "author": "Ronaldo Bezerra, Saúl Morales"
-      },
-      "occurrences": "0"
-    },
-    {
-      "song": {
         "id": "1790891988242",
         "title": "Um Só Deus",
         "artist": "Daniel Souza",
@@ -1954,7 +1954,7 @@
         "name": "Diego"
       },
       "responsible": "0",
-      "scheduled": "37"
+      "scheduled": "40"
     },
     {
       "member": {
@@ -1962,7 +1962,7 @@
         "name": "Fernanda"
       },
       "responsible": "0",
-      "scheduled": "44"
+      "scheduled": "46"
     },
     {
       "member": {
@@ -1970,7 +1970,7 @@
         "name": "Guilherme"
       },
       "responsible": "0",
-      "scheduled": "85"
+      "scheduled": "87"
     },
     {
       "member": {
@@ -1978,7 +1978,7 @@
         "name": "Gustavo"
       },
       "responsible": "0",
-      "scheduled": "33"
+      "scheduled": "36"
     },
     {
       "member": {
@@ -1986,7 +1986,7 @@
         "name": "Juliana"
       },
       "responsible": "0",
-      "scheduled": "53"
+      "scheduled": "55"
     },
     {
       "member": {
@@ -1994,7 +1994,7 @@
         "name": "Karina"
       },
       "responsible": "0",
-      "scheduled": "50"
+      "scheduled": "53"
     },
     {
       "member": {
@@ -2002,7 +2002,7 @@
         "name": "Leandro"
       },
       "responsible": "0",
-      "scheduled": "59"
+      "scheduled": "63"
     },
     {
       "member": {
@@ -2010,7 +2010,7 @@
         "name": "Lucas"
       },
       "responsible": "0",
-      "scheduled": "70"
+      "scheduled": "68"
     },
     {
       "member": {
@@ -2018,7 +2018,7 @@
         "name": "Lukinhas"
       },
       "responsible": "0",
-      "scheduled": "49"
+      "scheduled": "53"
     },
     {
       "member": {
@@ -2026,7 +2026,7 @@
         "name": "Malú"
       },
       "responsible": "0",
-      "scheduled": "47"
+      "scheduled": "52"
     },
     {
       "member": {
@@ -2034,7 +2034,7 @@
         "name": "Marcelo"
       },
       "responsible": "0",
-      "scheduled": "9"
+      "scheduled": "12"
     },
     {
       "member": {
@@ -2042,7 +2042,7 @@
         "name": "Marcos"
       },
       "responsible": "0",
-      "scheduled": "24"
+      "scheduled": "25"
     },
     {
       "member": {
@@ -2050,7 +2050,7 @@
         "name": "Nicole"
       },
       "responsible": "0",
-      "scheduled": "3"
+      "scheduled": "2"
     },
     {
       "member": {
@@ -2058,7 +2058,7 @@
         "name": "Renan"
       },
       "responsible": "0",
-      "scheduled": "37"
+      "scheduled": "38"
     },
     {
       "member": {
@@ -2066,7 +2066,7 @@
         "name": "Samuel"
       },
       "responsible": "0",
-      "scheduled": "94"
+      "scheduled": "99"
     },
     {
       "member": {
@@ -2074,7 +2074,7 @@
         "name": "Vini"
       },
       "responsible": "0",
-      "scheduled": "23"
+      "scheduled": "25"
     },
     {
       "member": {

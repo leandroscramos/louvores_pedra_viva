@@ -1,7 +1,7 @@
 {
   "filter": {
     "start": "2026-01-01",
-    "end": "2026-11-22",
+    "end": "2026-12-06",
     "service": null,
     "days": [
       "sun",
@@ -278,6 +278,32 @@
     {
       "songs": [
         {
+          "id": "1761051397113",
+          "title": "Consagração",
+          "artist": "Aline Barros",
+          "author": "Anderson Mattos, Marcelo de Mattos"
+        }
+      ],
+      "occurrences": "4",
+      "occurrences_by_day": "2,0,0,0,2,0,0",
+      "timestamps": "1769122800,1780833600,1781219919,1796558400"
+    },
+    {
+      "songs": [
+        {
+          "id": "1790079485651",
+          "title": "Deus Está Aqui / O Espírito de Deus / Manancial",
+          "artist": "Gabriela Rocha",
+          "author": "Francisco Javier Gacías Mateo, Bené Gomes, Ana Paula Valadão"
+        }
+      ],
+      "occurrences": "4",
+      "occurrences_by_day": "2,0,0,0,1,0,1",
+      "timestamps": "1790546400,1790895600,1792881000,1792965600"
+    },
+    {
+      "songs": [
+        {
           "id": "1762264941889",
           "title": "É Ele",
           "artist": "DROPS",
@@ -395,6 +421,19 @@
     {
       "songs": [
         {
+          "id": "1761050941558",
+          "title": "Oceanos",
+          "artist": "Ana Nóbrega",
+          "author": "Joel Houston, Matt Crocker, Salomon Ligthelm"
+        }
+      ],
+      "occurrences": "4",
+      "occurrences_by_day": "2,0,0,0,2,0,0",
+      "timestamps": "1770332400,1773612000,1787522400,1795734000"
+    },
+    {
+      "songs": [
+        {
           "id": "1762264813467",
           "title": "Rompendo em Fé",
           "artist": "Com. Ev. Inter. da Zona Sul",
@@ -499,6 +538,19 @@
     {
       "songs": [
         {
+          "id": "1762266627995",
+          "title": "Alto Preço",
+          "artist": "Asaph Borba",
+          "author": "Asaph Borba, Jan Gottfridsson"
+        }
+      ],
+      "occurrences": "3",
+      "occurrences_by_day": "3,0,0,0,0,0,0",
+      "timestamps": "1779055200,1788696000,1796558400"
+    },
+    {
+      "songs": [
+        {
           "id": "1761670629356",
           "title": "Bondade de Deus",
           "artist": "Isaias Saad",
@@ -512,15 +564,15 @@
     {
       "songs": [
         {
-          "id": "1761051397113",
-          "title": "Consagração",
-          "artist": "Aline Barros",
-          "author": "Anderson Mattos, Marcelo de Mattos"
+          "id": "1761654243271",
+          "title": "Canção do Apocalipse",
+          "artist": "Diante do Trono",
+          "author": "Ana Paula Valadão, Jennie Lee Riddle"
         }
       ],
       "occurrences": "3",
-      "occurrences_by_day": "1,0,0,0,2,0,0",
-      "timestamps": "1769122800,1780833600,1781219919"
+      "occurrences_by_day": "3,0,0,0,0,0,0",
+      "timestamps": "1779660000,1785103200,1796558400"
     },
     {
       "songs": [
@@ -538,15 +590,28 @@
     {
       "songs": [
         {
-          "id": "1790079485651",
-          "title": "Deus Está Aqui / O Espírito de Deus / Manancial",
-          "artist": "Gabriela Rocha",
-          "author": "Francisco Javier Gacías Mateo, Bené Gomes, Ana Paula Valadão"
+          "id": "1762265590269",
+          "title": "Diante da Cruz",
+          "artist": "Aline Barros",
+          "author": "Darlene Zschech, Reuben Morgan"
         }
       ],
       "occurrences": "3",
-      "occurrences_by_day": "2,0,0,0,1,0,0",
-      "timestamps": "1790546400,1790895600,1792965600"
+      "occurrences_by_day": "1,0,0,0,2,0,0",
+      "timestamps": "1769727600,1775775600,1796558400"
+    },
+    {
+      "songs": [
+        {
+          "id": "1762265420949",
+          "title": "Diz",
+          "artist": "Gabriela Rocha",
+          "author": "Jason Ingram, Lauren Daigle, Paul Mabury"
+        }
+      ],
+      "occurrences": "3",
+      "occurrences_by_day": "1,0,0,0,2,0,0",
+      "timestamps": "1789336800,1789686000,1795734000"
     },
     {
       "songs": [
@@ -599,19 +664,6 @@
       "occurrences": "3",
       "occurrences_by_day": "1,0,0,0,2,0,0",
       "timestamps": "1772751600,1791756000,1792105200"
-    },
-    {
-      "songs": [
-        {
-          "id": "1761050941558",
-          "title": "Oceanos",
-          "artist": "Ana Nóbrega",
-          "author": "Joel Houston, Matt Crocker, Salomon Ligthelm"
-        }
-      ],
-      "occurrences": "3",
-      "occurrences_by_day": "2,0,0,0,1,0,0",
-      "timestamps": "1770332400,1773612000,1787522400"
     },
     {
       "songs": [
@@ -690,6 +742,19 @@
       "occurrences": "3",
       "occurrences_by_day": "2,0,0,0,1,0,0",
       "timestamps": "1777240800,1784498400,1784848411"
+    },
+    {
+      "songs": [
+        {
+          "id": "1760470065486",
+          "title": "Renova-me",
+          "artist": "Aline Barros",
+          "author": "Marcos Witt"
+        }
+      ],
+      "occurrences": "3",
+      "occurrences_by_day": "1,0,0,0,2,0,0",
+      "timestamps": "1774216800,1774570096,1796338800"
     },
     {
       "songs": [
@@ -837,6 +902,19 @@
     {
       "songs": [
         {
+          "id": "1762265244057",
+          "title": "Vim Para Adorar-Te",
+          "artist": "Adoração e Adoradores e Ana Paula Valadão",
+          "author": "Tim Hughes"
+        }
+      ],
+      "occurrences": "3",
+      "occurrences_by_day": "1,0,0,0,2,0,0",
+      "timestamps": "1789941600,1790290800,1795734000"
+    },
+    {
+      "songs": [
+        {
           "id": "1760984475830",
           "title": "Yahweh Se Manifestará",
           "artist": "Marcos Freire, Julliany Souza e Léo Brandão",
@@ -859,19 +937,6 @@
       "occurrences": "2",
       "occurrences_by_day": "1,0,0,0,1,0,0",
       "timestamps": "1776636000,1776985200"
-    },
-    {
-      "songs": [
-        {
-          "id": "1762266627995",
-          "title": "Alto Preço",
-          "artist": "Asaph Borba",
-          "author": "Asaph Borba, Jan Gottfridsson"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "2,0,0,0,0,0,0",
-      "timestamps": "1779055200,1788696000"
     },
     {
       "songs": [
@@ -911,19 +976,6 @@
       "occurrences": "2",
       "occurrences_by_day": "0,0,0,0,2,0,0",
       "timestamps": "1776985200,1782432368"
-    },
-    {
-      "songs": [
-        {
-          "id": "1761654243271",
-          "title": "Canção do Apocalipse",
-          "artist": "Diante do Trono",
-          "author": "Ana Paula Valadão, Jennie Lee Riddle"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "2,0,0,0,0,0,0",
-      "timestamps": "1779660000,1785103200"
     },
     {
       "songs": [
@@ -1006,19 +1058,6 @@
     {
       "songs": [
         {
-          "id": "1762265590269",
-          "title": "Diante da Cruz",
-          "artist": "Aline Barros",
-          "author": "Darlene Zschech, Reuben Morgan"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "0,0,0,0,2,0,0",
-      "timestamps": "1769727600,1775775600"
-    },
-    {
-      "songs": [
-        {
           "id": "1762265429345",
           "title": "Diante de Ti",
           "artist": "Quatro Por Um",
@@ -1028,19 +1067,6 @@
       "occurrences": "2",
       "occurrences_by_day": "1,0,0,0,1,0,0",
       "timestamps": "1768773600,1769122800"
-    },
-    {
-      "songs": [
-        {
-          "id": "1762265420949",
-          "title": "Diz",
-          "artist": "Gabriela Rocha",
-          "author": "Jason Ingram, Lauren Daigle, Paul Mabury"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "1,0,0,0,1,0,0",
-      "timestamps": "1789336800,1789686000"
     },
     {
       "songs": [
@@ -1119,6 +1145,19 @@
       "occurrences": "2",
       "occurrences_by_day": "2,0,0,0,0,0,0",
       "timestamps": "1794780000,1795384800"
+    },
+    {
+      "songs": [
+        {
+          "id": "1762287862268",
+          "title": "Foi na Cruz | Nada Além do Sangue | O Rei está voltando",
+          "artist": "Fernandinho e Gabriel Guedes",
+          "author": ""
+        }
+      ],
+      "occurrences": "2",
+      "occurrences_by_day": "2,0,0,0,0,0,0",
+      "timestamps": "1783252800,1796558400"
     },
     {
       "songs": [
@@ -1331,19 +1370,6 @@
     {
       "songs": [
         {
-          "id": "1760470065486",
-          "title": "Renova-me",
-          "artist": "Aline Barros",
-          "author": "Marcos Witt"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "1,0,0,0,1,0,0",
-      "timestamps": "1774216800,1774570096"
-    },
-    {
-      "songs": [
-        {
           "id": "1762360494766",
           "title": "Restitui",
           "artist": "Toque no Altar",
@@ -1392,19 +1418,6 @@
       "occurrences": "2",
       "occurrences_by_day": "1,0,0,0,1,0,0",
       "timestamps": "1776031200,1784242800"
-    },
-    {
-      "songs": [
-        {
-          "id": "1762265244057",
-          "title": "Vim Para Adorar-Te",
-          "artist": "Adoração e Adoradores e Ana Paula Valadão",
-          "author": "Tim Hughes"
-        }
-      ],
-      "occurrences": "2",
-      "occurrences_by_day": "1,0,0,0,1,0,0",
-      "timestamps": "1789941600,1790290800"
     },
     {
       "songs": [
@@ -1548,6 +1561,19 @@
       "occurrences": "1",
       "occurrences_by_day": "1,0,0,0,0,0,0",
       "timestamps": "1790546400"
+    },
+    {
+      "songs": [
+        {
+          "id": "1762265276884",
+          "title": "Deus Cuida de Mim",
+          "artist": "Kleber Lucas",
+          "author": "Kleber Lucas"
+        }
+      ],
+      "occurrences": "1",
+      "occurrences_by_day": "0,0,0,0,1,0,0",
+      "timestamps": "1796338800"
     },
     {
       "songs": [
@@ -1743,19 +1769,6 @@
       "occurrences": "1",
       "occurrences_by_day": "1,0,0,0,0,0,0",
       "timestamps": "1779058552"
-    },
-    {
-      "songs": [
-        {
-          "id": "1762287862268",
-          "title": "Foi na Cruz | Nada Além do Sangue | O Rei está voltando",
-          "artist": "Fernandinho e Gabriel Guedes",
-          "author": ""
-        }
-      ],
-      "occurrences": "1",
-      "occurrences_by_day": "1,0,0,0,0,0,0",
-      "timestamps": "1783252800"
     },
     {
       "songs": [
@@ -2033,6 +2046,19 @@
     {
       "songs": [
         {
+          "id": "1792586576515",
+          "title": "Quem Dizes Que Eu Sou",
+          "artist": "Hillsong em Português",
+          "author": "Ben Fielding, Reuben Morgan"
+        }
+      ],
+      "occurrences": "1",
+      "occurrences_by_day": "0,0,0,0,0,0,1",
+      "timestamps": "1792881000"
+    },
+    {
+      "songs": [
+        {
           "id": "1781896204840",
           "title": "Quero Que Valorize",
           "artist": "Armando Filho",
@@ -2107,6 +2133,19 @@
       "occurrences": "1",
       "occurrences_by_day": "0,0,0,0,1,0,0",
       "timestamps": "1784242800"
+    },
+    {
+      "songs": [
+        {
+          "id": "1795623325684",
+          "title": "Tu Sondas",
+          "artist": "Ronaldo Bezerra",
+          "author": "Ronaldo Bezerra, Saúl Morales"
+        }
+      ],
+      "occurrences": "1",
+      "occurrences_by_day": "0,0,0,0,1,0,0",
+      "timestamps": "1796338800"
     },
     {
       "songs": [
@@ -2323,19 +2362,6 @@
           "title": "Caminho no Deserto",
           "artist": "Soraya Moraes",
           "author": "Osinachi Kalu Okoro"
-        }
-      ],
-      "occurrences": "0",
-      "occurrences_by_day": "0,0,0,0,0,0,0",
-      "timestamps": ""
-    },
-    {
-      "songs": [
-        {
-          "id": "1762265276884",
-          "title": "Deus Cuida de Mim",
-          "artist": "Kleber Lucas",
-          "author": "Kleber Lucas"
         }
       ],
       "occurrences": "0",
@@ -2683,19 +2709,6 @@
     {
       "songs": [
         {
-          "id": "1792586576515",
-          "title": "Quem Dizes Que Eu Sou",
-          "artist": "Hillsong em Português",
-          "author": "Ben Fielding, Reuben Morgan"
-        }
-      ],
-      "occurrences": "0",
-      "occurrences_by_day": "0,0,0,0,0,0,0",
-      "timestamps": ""
-    },
-    {
-      "songs": [
-        {
           "id": "1761827566831",
           "title": "Salmo 126",
           "artist": "Ministério Zoe",
@@ -2791,19 +2804,6 @@
           "title": "Tributo a Yehovah",
           "artist": "Paulo César Baruk",
           "author": "Adhemar de Campos"
-        }
-      ],
-      "occurrences": "0",
-      "occurrences_by_day": "0,0,0,0,0,0,0",
-      "timestamps": ""
-    },
-    {
-      "songs": [
-        {
-          "id": "1795623325684",
-          "title": "Tu Sondas",
-          "artist": "Ronaldo Bezerra",
-          "author": "Ronaldo Bezerra, Saúl Morales"
         }
       ],
       "occurrences": "0",
